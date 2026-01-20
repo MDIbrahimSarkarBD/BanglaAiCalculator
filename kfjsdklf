@@ -1,0 +1,10 @@
+[33m5223946[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m)[m  v 1.2.0Update permissions and build configuration for release
+[33m1c4cdc5[m Update version to 1.2.0
+[33m357a5b4[m feat: Implement edge-to-edge UI and improve app performance
+[33m14923a3[m feat: Add language toggle button to history screen
+[33m91543bf[m Refactor: Downgrade Android theme and clean up dependencies
+[33mb159897[m feat: update notifier and material theme - Add update notification services (`update_notifier`, `update_notifier_extra`, `update_notification_service`) - Integrate `package_info_plus` for version checking - Add Android Material dependency and update native themes to `Theme.Material3` - Correct `QUICKBOOT_POWERON` intent action in `AndroidManifest.xml` - Downgrade `printing` package and make `in_app_update` a dev dependency
+[33mc204212[m feat: Implement in-app update check
+[33m430184b[m feat: In-app update and database backup system - Update Android themes from Theme to Theme.AppCompat - Upgrade Android compileSdk and targetSdk to 36 - Add in_app_update dependency for app updates - Create backup_metadata table in the database
+[33mce8111c[m feat: Configure release signing and build optimizations
+[33m31cbd84[m feat(splash): update splash screen navigation logic

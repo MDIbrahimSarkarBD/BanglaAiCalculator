@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "629818416527",
+    "project_id": "baicalculator",
+    "storage_bucket": "baicalculator.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:629818416527:android:a0a08242804d92a7d77ffa",
+        "android_client_info": {
+          "package_name": "com.niteihobe.bangla_ai_calculator"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "629818416527-90i37h6mikrqpiohfuhrvvfjmaafsmt7.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.niteihobe.bangla_ai_calculator",
+            "certificate_hash": "aa5a3587a3dd05af2cf5cd6fc44d42be143178b4"
+          }
+        },
+        {
+          "client_id": "629818416527-m1t7m062hiqlo4pla04jq2ajmnnul03h.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAt6y0smDtW7VavYZyctGfvLTV8gGfNOk8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "629818416527-m1t7m062hiqlo4pla04jq2ajmnnul03h.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "629818416527-vqqdfmp08i1noore4m493m4lu1gk86mq.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.banglaAiCalculator"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

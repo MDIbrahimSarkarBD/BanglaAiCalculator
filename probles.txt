@@ -1,0 +1,511 @@
+E/SQLiteLog(13790): (1) table calculation_history has no column named needs_sync in "INSERT INTO calculation_history (expression, result, timestamp, name, note, is_bookmarked, reminder_time, reminder_triggered, is_alarm_enabled, alar
+I/flutter (13790): ❌ Error inserting to database: Dat
+abaseException(table calculation_history has no column named needs_sync (code 1 SQLITE_ERROR): , while compiling: INSERT INTO calculation_history (expression, 
+result, timestamp, name, note, is_bookmarked, reminder_time, reminder_triggered, is_alarm_enabled, alarm_time, alarm_sound_path, needs_sync, is_backed_up, created_at, updated_at) VALUES (?, ?, ?, NULL, NULL, ?, NULL, ?, ?, NULL, NULL, ?, ?, ?, ?)) sql 'INSERT INTO 
+calculation_history (expression, result, timestamp, name, note, is_bookmarked, reminder_time, reminder_triggered, is_alarm_enabled, alarm_time, alarm_sound_path, needs_sync, is_backed_up, created_at, updated_at) 
+VALUES (?, ?, ?, NULL, NULL, ?, NULL, ?, ?, NULL, NULL, ?, ?, ?, ?)' args [22+2+, 24, 1761662896125, 0, 0, 0, 0, 0, 1761662896126, 1761662896126]
+I/Quality (13790): Skipped: false 1 cost 25.064758 refreshRate 16398426 bit true processName com.niteihobe.bangla_ai_calculator
+E/SQLiteLog(13790): (1) table calculation_history has no column named needs_sync in "INSERT INTO calculation_history (expression, result, timestamp, name, note, is_bookmarked, reminder_time, reminder_triggered, is_alarm_enabled, alar
+I/flutter (13790): ❌ Error inserting to database: Dat
+abaseException(table calculation_history has no column named needs_sync (code 1 SQLITE_ERROR): , while compiling: INSERT INTO calculation_history (expression, 
+result, timestamp, name, note, is_bookmarked, reminder_time, reminder_triggered, is_alarm_enabled, alarm_time, alarm_sound_path, needs_sync, is_backed_up, created_at, updated_at) VALUES (?, ?, ?, NULL, NULL, ?, NULL, ?, ?, NULL, NULL, ?, ?, ?, ?)) sql 'INSERT INTO 
+calculation_history (expression, result, timestamp, name, note, is_bookmarked, reminder_time, reminder_triggered, is_alarm_enabled, alarm_time, alarm_sound_path, needs_sync, is_backed_up, created_at, updated_at) 
+VALUES (?, ?, ?, NULL, NULL, ?, NULL, ?, ?, NULL, NULL, ?, ?, ?, ?)' args [২২+২+, ২৪, 1761662901000, 0, 0, 0, 0, 0, 1761662901000, 1761662901000]
+D/VRI[MainActivity](13790): onFocusEvent false
+I/flutter (13790): 📱 অ্যাপের অবস্থা পরিবর্তিত হয়েছে
+ (AppLifecycleState.inactive) - সাউন্ড পজ করা হয়েছে 
+D/VRI[MainActivity](13790): dispatchAppVisibility visible:false
+I/SurfaceView(13790): 40704968 surfaceDestroyed
+D/BLASTBufferQueue(13790): [SurfaceView[com.niteihobe.bangla_ai_calculator/com.niteihobe.bangla_ai_calculator.MainActivity]#1](f:0,a:1) destructor()
+D/BufferQueueConsumer(13790): [SurfaceView[com.niteihobe.bangla_ai_calculator/com.niteihobe.bangla_ai_calculator.MainActivity]#1(BLAST Consumer)1](id:35de00000001,api:0,p:-1,c:13790) disconnect
+D/SurfaceView(13790): 190184313positionLost mSurfaceControl is null return;
+D/OpenGLRenderer(13790): RenderProxy::destroy: this=0xb400007263a28600, mContext=0xb4000072516d7880       
+D/OpenGLRenderer(13790): SkiaOpenGLPipeline::setSurface: this=0xb40000728c836700, surface=NULL
+D/BLASTBufferQueue(13790): [VRI[MainActivity]#0](f:0,a:1) destructor()
+E/BLASTBufferQueue(13790): [VRI[MainActivity]#0](f:0,a:1) Applying pending transactions on dtor 2
+D/BufferQueueConsumer(13790): [VRI[MainActivity]#0(BLAST Consumer)0](id:35de00000000,api:0,p:-1,c:13790) disconnect
+D/VRI[MainActivity](13790): setWindowStopped stopped:true
+I/flutter (13790): 📱 অ্যাপের অবস্থা পরিবর্তিত হয়েছে
+ (AppLifecycleState.hidden) - সাউন্ড পজ করা হয়েছে   
+I/flutter (13790): 📱 অ্যাপের অবস্থা পরিবর্তিত হয়েছে
+ (AppLifecycleState.paused) - সাউন্ড পজ করা হয়েছে   
+I/GED     (13790): ged_boost_gpu_freq, level 100, eOrigin 2, final_idx 24, oppidx_max 24, oppidx_min 0    
+I/GED     (13790): ged_boost_gpu_freq, level 100, eOrigin 2, final_idx 24, oppidx_max 24, oppidx_min 0    
+D/OpenGLRenderer(13790): RenderProxy::destroy: this=0xb400007263a28600, mContext=0xb4000072516d7880       
+D/OpenGLRenderer(13790): SkiaOpenGLPipeline::setSurface: this=0xb40000728c836700, surface=NULL
+D/OpenGLRenderer(13790): trimMemory:context=0xb4000072e696e040, level=80
+I/GED     (13790): ged_boost_gpu_freq, level 100, eOrigin 2, final_idx 24, oppidx_max 24, oppidx_min 0    
+D/OpenGLRenderer(13790): RenderThread::destroyRenderingContext: this=0xb4000072e689d800
+D/OpenGLRenderer(13790): SkiaOpenGLPipeline::onContextDestroyed: this=0xb40000728c836700
+I/GED     (13790): ged_boost_gpu_freq, level 100, eOrigin 2, final_idx 24, oppidx_max 24, oppidx_min 0    
+D/OplusScrollToTopManager(13790): com.niteihobe.bangla_ai_calculator/com.niteihobe.bangla_ai_calculator.MainActivity,This DecorView@1fd197f[MainActivity] change focus to false
+D/OpenGLRenderer(13790): RenderProxy::destroy: this=0xb400007263a28600, mContext=0xb4000072516d7880       
+D/OpenGLRenderer(13790): SkiaOpenGLPipeline::setSurface: this=0xb40000728c836700, surface=NULL
+I/FA      (13790): Application backgrounded at: timestamp_millis: 1761662916051
+D/ActivityThread(13790): do gfx trim 40 success
+D/VRI[MainActivity](13790): dispatchAppVisibility visible:true
+D/VRI[MainActivity](13790): setWindowStopped stopped:false
+I/flutter (13790): 📱 অ্যাপের অবস্থা পরিবর্তিত হয়েছে
+ (AppLifecycleState.hidden) - সাউন্ড পজ করা হয়েছে   
+I/flutter (13790): 📱 অ্যাপের অবস্থা পরিবর্তিত হয়েছে
+ (AppLifecycleState.inactive) - সাউন্ড পজ করা হয়েছে 
+I/Quality (13790): Skipped: false 1 cost 25.787462 refreshRate 16387167 bit true processName com.niteihobe.bangla_ai_calculator
+D/BufferQueueConsumer(13790): [](id:35de00000003,api:0,p:-1,c:13790) connect: controlledByApp=false       
+E/IPCThreadState(13790): attemptIncStrongHandle(93): 
+Not supported
+E/IPCThreadState(13790): attemptIncStrongHandle(63): 
+Not supported
+E/OpenGLRenderer(13790): Device claims wide gamut support, cannot find matching config, error = EGL_SUCCESS
+W/OpenGLRenderer(13790): Failed to initialize 101010-2 format, error = EGL_SUCCESS
+D/skia    (13790): GrGLMakeAssembledInterface verStr 
+OpenGL ES 3.2 v1.r32p1-01eac0.2a893c04ca0026c2e6802dbe7d7af5c5
+D/skia    (13790): GrGLMakeAssembledGLESInterface verStr OpenGL ES 3.2 v1.r32p1-01eac0.2a893c04ca0026c2e6802dbe7d7af5c5
+D/skia    (13790): extensions init verString=OpenGL ES 3.2 v1.r32p1-01eac0.2a893c04ca0026c2e6802dbe7d7af5c5
+D/BufferQueueConsumer(13790): [](id:35de00000004,api:0,p:-1,c:13790) connect: controlledByApp=false       
+I/SurfaceView(13790): 40704968 visibleChanged -- surfaceCreated
+E/gralloc4(13790): ERROR: Format allocation info not 
+found for format: 38
+E/gralloc4(13790): ERROR: Format allocation info not 
+found for format: 0
+E/gralloc4(13790): Invalid base format! req_base_format = 0x0, req_format = 0x38, type = 0x0
+E/gralloc4(13790): ERROR: Unrecognized and/or unsupported format 0x38 and usage 0xb00
+E/Gralloc4(13790): isSupported(1, 1, 56, 1, ...) failed with 5
+E/GraphicBufferAllocator(13790): Failed to allocate (4 x 4) layerCount 1 format 56 usage b00: 5
+E/AHardwareBuffer(13790): GraphicBuffer(w=4, h=4, lc=1) failed (Unknown error -5), handle=0x0
+E/gralloc4(13790): ERROR: Format allocation info not 
+found for format: 38
+E/gralloc4(13790): ERROR: Format allocation info not 
+found for format: 0
+E/gralloc4(13790): Invalid base format! req_base_format = 0x0, req_format = 0x38, type = 0x0
+E/gralloc4(13790): ERROR: Unrecognized and/or unsupported format 0x38 and usage 0xb00
+E/Gralloc4(13790): isSupported(1, 1, 56, 1, ...) failed with 5
+E/GraphicBufferAllocator(13790): Failed to allocate (4 x 4) layerCount 1 format 56 usage b00: 5
+E/AHardwareBuffer(13790): GraphicBuffer(w=4, h=4, lc=1) failed (Unknown error -5), handle=0x0
+I/SurfaceView(13790): 40704968 surfaceChanged -- format=4 w=720 h=1573
+D/VRI[MainActivity](13790): registerCallbacksForSync 
+syncBuffer=false
+D/BLASTBufferQueue(13790): [VRI[MainActivity]#3](f:0,a:1) acquireNextBufferLocked size=720x1600 mFrameNumber=1 applyTransaction=true mTimestamp=321083747263214(auto) mPendingTransactions.size=0 graphicBufferId=59227599011878 transform=0
+D/VRI[MainActivity](13790): Received frameCommittedCallback lastAttemptedDrawFrameNum=1 didProduceBuffer=true syncBuffer=false
+I/gralloc4(13790): @set_metadata: update dataspace from GM (0x08010000 -> 0x00000000)
+D/BLASTBufferQueue(13790): [SurfaceView[com.niteihobe.bangla_ai_calculator/com.niteihobe.bangla_ai_calculator.MainActivity]#4](f:0,a:1) acquireNextBufferLocked size=720x1573 mFrameNumber=1 applyTransaction=true mTimestamp=321083762189368(auto) mPendingTransactions.size=0 graphicBufferId=59227599011873 transform=0    
+D/VRI[MainActivity](13790): draw finished.
+D/VRI[MainActivity](13790): onFocusEvent true        
+I/flutter (13790): 📱 অ্যাপ ফোরগ্রাউন্ডে এসেছে - সাউন
+্ড পুনরায় চালু করা হয়েছে
+I/gralloc4(13790): @set_metadata: update dataspace from GM (0x08010000 -> 0x00000000)
+I/gralloc4(13790): @set_metadata: update dataspace from GM (0x08010000 -> 0x00000000)
+D/AudioManager(13790): dispatching onAudioFocusChange(-1) to android.media.AudioManager@10bd78exyz.luan.audioplayers.player.ModernFocusManager$$ExternalSyntheticLambda0@141f1a7
+D/AudioManager(13790): dispatching onAudioFocusChange(-1) to android.media.AudioManager@10bd78exyz.luan.audioplayers.player.ModernFocusManager$$ExternalSyntheticLambda0@38c3baf
+D/AudioManager(13790): dispatching onAudioFocusChange(-1) to android.media.AudioManager@10bd78exyz.luan.audioplayers.player.ModernFocusManager$$ExternalSyntheticLambda0@705d745
+D/AudioManager(13790): dispatching onAudioFocusChange(-1) to android.media.AudioManager@10bd78exyz.luan.audioplayers.player.ModernFocusManager$$ExternalSyntheticLambda0@c6ae3cb
+D/AudioManager(13790): dispatching onAudioFocusChange(-1) to android.media.AudioManager@10bd78exyz.luan.audioplayers.player.ModernFocusManager$$ExternalSyntheticLambda0@531a2c1
+I/gralloc4(13790): @set_metadata: update dataspace from GM (0x08010000 -> 0x00000000)
+I/gralloc4(13790): @set_metadata: update dataspace from GM (0x08010000 -> 0x00000000)
+D/OplusScrollToTopManager(13790): com.niteihobe.bangla_ai_calculator/com.niteihobe.bangla_ai_calculator.MainActivity,This DecorView@1fd197f[MainActivity] change focus to true
+I/a_ai_calculator(13790): Background concurrent copying GC freed 4236KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 4015KB/8030KB, paused 216us,443us total 
+131.710ms
+D/VRI[MainActivity](13790): onFocusEvent false
+I/flutter (13790): 📱 অ্যাপের অবস্থা পরিবর্তিত হয়েছে
+ (AppLifecycleState.inactive) - সাউন্ড পজ করা হয়েছে 
+D/VRI[MainActivity](13790): dispatchAppVisibility visible:false
+I/SurfaceView(13790): 40704968 surfaceDestroyed
+D/BLASTBufferQueue(13790): [SurfaceView[com.niteihobe.bangla_ai_calculator/com.niteihobe.bangla_ai_calculator.MainActivity]#4](f:0,a:1) destructor()
+D/BufferQueueConsumer(13790): [SurfaceView[com.niteihobe.bangla_ai_calculator/com.niteihobe.bangla_ai_calculator.MainActivity]#4(BLAST Consumer)4](id:35de00000004,api:0,p:-1,c:13790) disconnect
+D/SurfaceView(13790): 167185435positionLost mSurfaceControl is null return;
+D/OpenGLRenderer(13790): RenderProxy::destroy: this=0xb400007263a28600, mContext=0xb4000072516d7880       
+D/OpenGLRenderer(13790): SkiaOpenGLPipeline::setSurface: this=0xb40000728c836700, surface=NULL
+D/BLASTBufferQueue(13790): [VRI[MainActivity]#3](f:0,a:1) destructor()
+D/BufferQueueConsumer(13790): [VRI[MainActivity]#3(BLAST Consumer)3](id:35de00000003,api:0,p:-1,c:13790) disconnect
+D/VRI[MainActivity](13790): setWindowStopped stopped:true
+I/flutter (13790): 📱 অ্যাপের অবস্থা পরিবর্তিত হয়েছে
+ (AppLifecycleState.hidden) - সাউন্ড পজ করা হয়েছে   
+I/flutter (13790): 📱 অ্যাপের অবস্থা পরিবর্তিত হয়েছে
+ (AppLifecycleState.paused) - সাউন্ড পজ করা হয়েছে   
+I/GED     (13790): ged_boost_gpu_freq, level 100, eOrigin 2, final_idx 24, oppidx_max 24, oppidx_min 0    
+D/OplusScrollToTopManager(13790): com.niteihobe.bangla_ai_calculator/com.niteihobe.bangla_ai_calculator.MainActivity,This DecorView@1fd197f[MainActivity] change focus to false
+I/GED     (13790): ged_boost_gpu_freq, level 100, eOrigin 2, final_idx 24, oppidx_max 24, oppidx_min 0    
+D/OpenGLRenderer(13790): RenderProxy::destroy: this=0xb400007263a28600, mContext=0xb4000072516d7880       
+D/OpenGLRenderer(13790): SkiaOpenGLPipeline::setSurface: this=0xb40000728c836700, surface=NULL
+D/OpenGLRenderer(13790): trimMemory:context=0xb4000072e696e040, level=80
+igin 2, final_idx 24, oppidx_max 24, oppidx_min 0    
+D/OpenGLRenderer(13790): RenderThread::destroyRenderiD/OpenGLRenderer(13790): SkiaOpenGLPipeline::onContextDestroyed: this=0xb40000728c836700
+I/GED     (13790): ged_boost_gpu_freq, level 100, eOrigin 2, final_idx 24, oppidx_max 24, oppidx_min 0    
+D/FileSaver(13790): Detached From Activity
+I/flutter (13790): 📱 অ্যাপের অবস্থা পরিবর্তিত হয়েছে
+ (AppLifecycleState.detached) - সাউন্ড পজ করা হয়েছে 
+D/FileSaver(13790): Detached From Engine
+Lost connection to device.
+(TraeAI-3) E:\ACP\Android Project 2025\flutter project\kilo_code\bangla_ai_calculator [0:0] $
+(TraeAI-3) E:\ACP\Android Project 2025\flutter project\kilo_code\bangla_ai_calculator [0:0] $ flutter run 
+--profile --trace-skia
+Launching lib\main.dart on RMX3191 (wireless) in
+profile mode...
+Running Gradle task 'assembleProfile'...
+              13.5s
+√ Built build\app\outputs\flutter-apk\app-profile.apk(34.6MB)
+Installing build\app\outputs\flutter-apk\app-profile.
+
+Application finished.
+Terminate batch job (Y/N)? y
+(TraeAI-3) E:\ACP\Android Project 2025\flutter project\kilo_code\bangla_ai_calculator [1:255] $
+(TraeAI-3) E:\ACP\Android Project 2025\flutter project\kilo_code\bangla_ai_calculator [1:255] $ flutter run --profile
+Launching lib\main.dart on RMX3191 (wireless) in
+profile mode...
+Running Gradle task 'assembleProfile'...
+              16.8s
+√ Built build\app\outputs\flutter-apk\app-profile.apk(34.6MB)
+Installing build\app\outputs\flutter-apk\app-profile.apk...        63.2s
+I/flutter (30655): [IMPORTANT:flutter/shell/platform/android/android_context_vk_impeller.cc(62)] Using the Impeller rendering backend (Vulkan).
+
+Flutter run key commands.
+h List all available interactive commands.
+c Clear the screen
+q Quit (terminate the application on the device).
+
+A Dart VM Service on RMX3191 (wireless) is available 
+at: http://127.0.0.1:63679/GhgYIDwRnoY=/
+D/FirebaseAuth(30655): Notifying id token listeners about user ( u0DETTtmjwdbwLaPe0eymihlDz52 ).
+I/flutter (30655): 💾 Settings loaded: enabled=true, 
+volume=0.5, sound=click.mp3
+I/flutter (30655): 🔄 Loading sound files into cache...
+I/flutter (30655): ✅ Sound files loaded successfully 
+I/flutter (30655): 🎛️ Audio player pool created with 
+ size: 10
+I/Quality (30655): Skipped: false 3 cost 62.391785 refreshRate 16400257 bit true processName com.niteihobe.bangla_ai_calculator
+I/Quality (30655): Skipped: false 2 cost 37.129913 refreshRate 16400257 bit true processName com.niteihobe.bangla_ai_calculator
+I/flutter (30655): ✅ SoundManager initialized success
+fully
+I/flutter (30655): ✅ সাউন্ড ম্যানেজার সফলভাবে ইনিশিয়
+ালাইজ হয়েছে
+I/Quality (30655): Skipped: false 2 cost 37.955574 refreshRate 16400257 bit true processName com.niteihobe.bangla_ai_calculator
+I/flutter (30655): ✅ নোটিফিকেশন সেবা সফলভাবে ইনিশিয়ালাইজ হয়েছে
+I/flutter (30655): ✅ অ্যালার্ম সেবা সফলভাবে ইনিশিয়াল
+াইজ হয়েছে
+I/flutter (30655): ✅ থিম প্রোভাইডার সফলভাবে ইনিশিয়াল
+াইজ হয়েছে
+I/Quality (30655): Skipped: false 3 cost 51.778496 refreshRate 16400257 bit true processName com.niteihobe.bangla_ai_calculator
+W/libc    (30655): Access denied finding property "persist.vendor.debug.gpud.enable"
+I/gralloc4(30655): @set_metadata: update dataspace from GM (0x08010000 -> 0x00000000)
+D/BLASTBufferQueue(30655): [SurfaceView[com.niteihobe.bangla_ai_calculator/com.niteihobe.bangla_ai_calculator.MainActivity]#1](f:0,a:1) acquireNextBufferLocked size=720x1573 mFrameNumber=1 applyTransaction=true mTimestamp=321920776614879(auto) mPendingTransactions.size=0 graphicBufferId=131662222458890 transform=0   
+I/gralloc4(30655): @set_metadata: update dataspace from GM (0x08010000 -> 0x00000000)
+I/flutter (30655): ✅ StorageService initialized succe
+ssfully
+I/flutter (30655): ✅ StorageService initialized succe
+ssfully
+D/VRI[MainActivity](30655): registerCallbacksForSync 
+syncBuffer=false
+I/mali    (30655): [DebugProp] GPU Debug-Mechanism Disable !
+D/BLASTBufferQueue(30655): [VRI[MainActivity]#0](f:0,a:1) acquireNextBufferLocked size=720x1600 mFrameNumber=1 applyTransaction=true mTimestamp=321921098054879(auto) mPendingTransactions.size=0 graphicBufferId=131662222458895 transform=0
+D/VRI[MainActivity](30655): Received frameCommittedCallback lastAttemptedDrawFrameNum=1 didProduceBuffer=true syncBuffer=false
+W/Parcel  (30655): Expecting binder but got null!
+D/VRI[MainActivity](30655): draw finished.
+I/gralloc4(30655): @set_metadata: update dataspace from GM (0x08010000 -> 0x00000000)
+I/gralloc4(30655): @set_metadata: update dataspace from GM (0x08010000 -> 0x00000000)
+I/gralloc4(30655): @set_metadata: update dataspace from GM (0x08010000 -> 0x00000000)
+D/VRI[MainActivity](30655): onFocusEvent true
+I/a_ai_calculator(30655): Compiler allocated 4822KB to compile void android.view.ViewRootImpl.performTraversals()
+The Flutter DevTools debugger and profiler on RMX3191(wireless) is available at:
+http://127.0.0.1:9103?uri=http://127.0.0.1:63679/GhgYIDwRnoY=/
+D/OplusScrollToTopManager(30655): com.niteihobe.bangla_ai_calculator/com.niteihobe.bangla_ai_calculator.MainActivity,This DecorView@1bed1ac[MainActivity] change focus to true
+D/ProfileInstaller(30655): Installing profile for com.niteihobe.bangla_ai_calculator
+I/a_ai_calculator(30655): Background concurrent copying GC freed 8384KB AllocSpace bytes, 29(792KB) LOS objects, 49% free, 3489KB/6978KB, paused 214us,41us total 239.192ms
+D/OplusInputMethodManagerInternal(30655): get inputMethodManager extension: com.android.internal.view.IInputMethodManager$Stub$Proxy@8726cb7
+I/Quality (30655): Skipped: false 1 cost 30.261768 refreshRate 16401114 bit true processName com.niteihobe.bangla_ai_calculator
+D/MediaCodec(30655): CreateByType: mime audio/mpeg, encoder 0
+D/MediaCodecList(30655): codecHandlesFormat: no format, so no extra checks
+D/MediaCodecList(30655): codecHandlesFormat: no format, so no extra checks
+D/MediaCodecList(30655): codecHandlesFormat: no format, so no extra checks
+D/MediaCodecList(30655): codecHandlesFormat: no format, so no extra checks
+D/CCodecBufferChannel(30655): mBufferCountDebug=0 mIsUserLoad=1
+D/OplusCCodec(30655): OplusCCodec [164]: (0xb40000726ab13c00)
+W/libc    (30655): Access denied finding property "vendor.oplus.media.vpp.stutter"
+D/ListServiceUtils(30655): mListServiceUtils::init CallingPid 30655
+D/ListServiceUtils(30655): mListServiceUtils::init this 0xb40000726ab55b00
+V/ListServiceUtils(30655): checkInListByUid module:sr-osie-whitelist uid:10451 cost 957us return 0        
+V/ListServiceUtils(30655): checkInListByUid start module:video-setsurface-error uid:10451  time 321993003039us
+V/ListServiceUtils(30655): checkInListByUid end module:video-setsurface-error uid:10451  time 321993003592us
+D/ListServiceUtils(30655): checkInListByUid module:video-setsurface-error uid:10451 cost 552us return 0   
+D/CCodecBufferChannel(30655): mBufferCountDebug=0 mIsUserLoad=1
+D/MediaCodec(30655): [0xb4000072f2c96000] init: CCodec 0xb40000726ab13c00, CCodecBufferChannel 0xb40000722253b818
+D/MediaCodec(30655): [0xb4000072f2c96000] setState: 1D/CCodec  (30655): allocate(c2.mtk.mp3.decoder)      
+I/Codec2Client(30655): Available Codec2 services: "default" "software"
+I/CCodec  (30655): setting up 'default' as default (vendor) store
+I/CCodec  (30655): Created component [c2.mtk.mp3.decoder]
+D/CCodecBufferChannel(30655): [0xb40000722253b818] setComponent: mName c2.mtk.mp3.decoder#936, mPipelineWatcher 0xb40000722253bc80
+D/CCodecBufferChannel(30655): PipelineWatcher debug info [c2.mtk.mp3.decoder#936] enable=0
+D/CCodecConfig(30655): read media type: audio/mpeg   
+D/ReflectedParamUpdater(30655): extent() != 1 for single value type: algo.buffers.max-count.values        
+D/ReflectedParamUpdater(30655): extent() != 1 for single value type: output.subscribed-indices.values     
+D/ReflectedParamUpdater(30655): extent() != 1 for single value type: input.buffers.allocator-ids.values   
+D/ReflectedParamUpdater(30655): extent() != 1 for single value type: output.buffers.allocator-ids.values  
+D/ReflectedParamUpdater(30655): extent() != 1 for single value type: algo.buffers.allocator-ids.values    
+D/ReflectedParamUpdater(30655): extent() != 1 for single value type: output.buffers.pool-ids.values       
+D/ReflectedParamUpdater(30655): extent() != 1 for single value type: algo.buffers.pool-ids.values
+I/CCodecConfig(30655): query failed after returning 7 values (BAD_INDEX)
+D/CCodecConfig(30655): c2 config diff is Dict {      
+D/CCodecConfig(30655):   c2::u32 coded.bitrate.value 
+= 64000
+D/CCodecConfig(30655):   c2::u32 input.buffers.max-size.value = 65536
+D/CCodecConfig(30655):   c2::u32 input.delay.value = 
+0
+D/CCodecConfig(30655):   string input.media-type.value = "audio/mpeg"
+D/CCodecConfig(30655):   string output.media-type.value = "audio/raw"
+D/CCodecConfig(30655):   c2::u32 raw.channel-count.value = 2
+D/CCodecConfig(30655):   c2::u32 raw.sample-rate.value = 44100
+D/CCodecConfig(30655): }
+D/MediaCodec(30655): [0xb4000072f2c96000] setState: 2I/MediaCodec(30655): [0xb4000072f2c96000] [c2.mtk.mp3.decoder] configure, format : AMessage(what = 0x00000000) = {
+I/MediaCodec(30655):   string mime = "audio/mpeg"
+I/MediaCodec(30655):   int64_t durationUs = 168000   
+I/MediaCodec(30655):   int32_t track-id = 1
+I/MediaCodec(30655):   int32_t bitrate = 320000      
+I/MediaCodec(30655):   int32_t channel-count = 2     
+I/MediaCodec(30655):   int32_t sample-rate = 48000   
+I/MediaCodec(30655): }
+D/MediaCodec(30655): flushMediametrics
+D/MediaCodec(30655): [0xb4000072f2c96000] setState: 3D/OplusCCodec(30655): [initiateConfigureComponent:L709] OplusFeedbackInfo  mFeedbackID:-5476376655466251264
+V/ListServiceUtils(30655): checkInListByUid module:sr-osie-whitelist uid:10451 cost 837us return 0        
+D/OplusCCodec(30655): debug enabled , debugType :0   
+D/OplusCCodec(30655): [configOplusVppTypeV2:L282] whitelist:sr-osie-whitelist
+V/ListServiceUtils(30655): checkInListByUid module:sr-osie-whitelist uid:10451 cost 501us return 0        
+D/OplusCCodec(30655): [configOplusVppTypeV2:L300] value:  - 0
+V/ListServiceUtils(30655): checkInListByUid module:media-sched-boost uid:10451 cost 711us return 0        
+D/OplusMediaCodecUtils(30655): getProcessName: pid=30655 name=[com.niteihobe.bangla_ai_calculator] successD/CCodec  (30655): [c2.mtk.mp3.decoder] buffers are bound to CCodec for this session
+D/CCodecConfig(30655): no c2 equivalents for durationUs
+D/CCodecConfig(30655): no c2 equivalents for track-idD/CCodecConfig(30655): no c2 equivalents for tp-ux-tid
+D/CCodecConfig(30655): no c2 equivalents for flags   
+D/ReflectedParamUpdater(30655): vendor.oplus.vpp.white.list.value found, but param #1107330561 isn't present to update
+D/CCodecConfig(30655): c2 config diff is   c2::u32 coded.bitrate.value = 320000
+D/CCodecConfig(30655):   c2::u32 raw.sample-rate.value = 48000
+W/Codec2Client(30655): query -- param skipped: index 
+= 1107298332.
+D/CCodec  (30655): encoding statistics level = 0     
+D/CCodec  (30655): setup formats input: AMessage(what = 0x00000000) = {
+D/CCodec  (30655):   int32_t bitrate = 320000        
+D/CCodec  (30655):   int32_t channel-count = 2       
+D/CCodec  (30655):   int32_t max-input-size = 65536  
+D/CCodec  (30655):   string mime = "audio/mpeg"      
+D/CCodec  (30655):   int32_t sample-rate = 48000
+D/CCodec  (30655): }
+D/CCodec  (30655): setup formats output: AMessage(what = 0x00000000) = {
+D/CCodec  (30655):   int32_t channel-count = 2       
+D/CCodec  (30655):   string mime = "audio/raw"       
+D/CCodec  (30655):   int32_t sample-rate = 48000     
+D/CCodec  (30655):   int32_t android._config-pcm-encoding = 2
+D/CCodec  (30655): }
+I/CCodecConfig(30655): query failed after returning 7 values (BAD_INDEX)
+D/MediaCodec(30655): [0xb4000072f2c96000] setState: 4D/MediaCodec(30655): [0xb4000072f2c96000] setState: 5W/Codec2Client(30655): query -- param skipped: index 
+= 1342179345.
+W/Codec2Client(30655): query -- param skipped: index 
+= 2415921170.
+D/C2Store (30655): Using ION
+D/CCodecBufferChannel(30655): [c2.mtk.mp3.decoder#936] Created input block pool with allocatorID 16 => poolID 17 - OK (0)
+I/CCodecBufferChannel(30655): [c2.mtk.mp3.decoder#936] Created output block pool with allocatorID 16 => poolID 1088 - OK
+D/CCodecBufferChannel(30655): [c2.mtk.mp3.decoder#936] Configured output block pool ids 1088 => OK        
+D/CCodecBufferChannel(30655): [0xb40000722253b818] [c2.mtk.mp3.decoder#936] start: output->outputDelay 0, 
+output->numSlots 4
+D/CCodecBuffers(30655): [c2.mtk.mp3.decoder#936:1D-Output.Impl[N]] converted 0 buffers to array mode of 4 
+E/ion     (30655): ioctl c0044901 failed with code -1: Invalid argument
+D/MediaCodec(30655): [0xb4000072f2c96000] setState: 6D/SoundPool::Sound(30655): begin to decode(fd=202)
+D/CCodecBuffers(30655): [c2.mtk.mp3.decoder#936:1D-Input.Impl[N]] converted 4 buffers to array mode of 4  
+D/PipelineWatcher(30655): [0xb40000722253bc80] pipelineFull: too many frames in pipeline (4)
+D/CCodecBufferChannel(30655): [c2.mtk.mp3.decoder#936] input EOS
+D/MediaCodec(30655): [0xb4000072f2c96000] [c2.mtk.mp3.decoder] stop
+D/MediaCodec(30655): [0xb4000072f2c96000] setState: 9D/OplusCCodec(30655): initiateShutdown [791]: (0xb40000726ab13c00) keepComponentAllocated=1
+D/CCodecBufferChannel(30655): [c2.mtk.mp3.decoder#936] MediaCodec discarded an unknown buffer
+D/CCodecBufferChannel(30655): [c2.mtk.mp3.decoder#936] MediaCodec discarded an unknown buffer
+D/MediaCodec(30655): [0xb4000072f2c96000] [c2.mtk.mp3.decoder] kWhatStopCompleted
+D/MediaCodec(30655): [0xb4000072f2c96000] setState: 2D/SoundPool::Sound(30655): end to decode (fd=202)    
+D/MediaCodec(30655): [0xb4000072f2c96000] [c2.mtk.mp3.decoder] release
+D/MediaCodec(30655): [0xb4000072f2c96000] setState: 10
+D/OplusCCodec(30655): initiateShutdown [791]: (0xb40000726ab13c00) keepComponentAllocated=0
+I/hw-BpHwBinder(30655): onLastStrongRef automatically unlinking death recipients
+D/MediaCodec(30655): [0xb4000072f2c96000] [c2.mtk.mp3.decoder] kWhatReleaseCompleted
+D/MediaCodec(30655): [0xb4000072f2c96000] setState: 0D/MediaCodec(30655): [0xb4000072f2c96000] ~MediaCodecD/MediaCodec(30655): flushMediametrics
+D/OplusCCodec(30655): ~OplusCCodec [183]: (0xb40000726ab13c00)
+D/OplusFeedbackInfo(30655): ~OplusAnalysisFPS        
+I/AudioTrack(30655): set(): type=audio,case=1,attributes=1,content_type=2,usage=1,source=0,flags=0x800    
+D/AudioTrackExtImpl(30655): AudioTrackExtImpl init   
+D/AudioTrack(30655): set(): streamType 3, sampleRate 
+48000, format 0x1, channelMask 0x3, frameCount 0, flags #4, notificationFrames 0, sessionId 0, transferType 0, uid -1, pid -1
+I/AudioTrack(30655): set(): 0xb4000072224f2600, Create AudioTrackThread, tid = 31964
+V/ListServiceUtils(30655): checkInListByUid module:audio-choppy-boost uid:10451 cost 429us return 0       
+D/AudioTrackExtImpl(30655): setAudioBoostTid
+D/AudioTrackExtImpl(30655): oplusDumpValue PID is 30655  Tid is 30655
+I/AudioTrack(30655): createTrack_l(0): AUDIO_OUTPUT_FLAG_FAST successful; frameCount 0 -> 8064
+I/AudioTrack(30655): createTrack_l(2932) on outputId(13) : 0xb4000072224f2600, mCblk = 0x73b527c000,  mLatency = 210, mAfLatency = 42, frameCount = 8064, mSampleRate = 48000, mFlags = 0x4, mReqFrameCount = 8064, 
+mNotificationFramesAct = 0
+D/AudioTrack(30655): setVolume(2932) left 0.500 right 0.500 , callingPid 30655
+D/AudioTrack(30655): start(2932): prior state:STATE_STOPPED output 13 stream 3 session 19161
+D/AudioTrackExtImpl(30655): setAudioBoostTid
+D/AudioTrackExtImpl(30655): setAudioBoostTid This tid has been boosted
+D/AudioTrack(30655): stop(2932): prior state:STATE_ACTIVE output 13 stream 3 session 19161
+D/AudioTrackExtImpl(30655): clearAudioBoostTid       
+D/AudioTrackExtImpl(30655): clearAudioBoostTid  pid 30655  tid 30655
+I/AudioTrack(30655): stop(2932): 0xb4000072224f2600 stop done
+E/SQLiteLog(30655): (1) table calculation_history has no column named needs_sync in "INSERT INTO calculation_history (expression, result, timestamp, name, note, is_bookmarked, reminder_time, reminder_triggered, is_alarm_enabled, alar
+I/flutter (30655): ❌ Error inserting to database: Dat
+abaseException(table calculation_history has no column named needs_sync (code 1 SQLITE_ERROR): , while compiling: INSERT INTO calculation_history (expression, 
+result, timestamp, name, note, is_bookmarked, reminder_time, reminder_triggered, is_alarm_enabled, alarm_time, alarm_sound_path, needs_sync, is_backed_up, created_at, updated_at) VALUES (?, ?, ?, NULL, NULL, ?, NULL, ?, ?, NULL, NULL, ?, ?, ?, ?)) sql 'INSERT INTO 
+calculation_history (expression, result, timestamp, name, note, is_bookmarked, reminder_time, reminder_triggered, is_alarm_enabled, alarm_time, alarm_sound_path, needs_sync, is_backed_up, created_at, updated_at) 
+VALUES (?, ?, ?, NULL, NULL, ?, NULL, ?, ?, NULL, NULL, ?, ?, ?, ?)' args [৭, ৭, 1761663848308, 0, 0, 0, 0, 0, 1761663848309, 1761663848309]
+D/BufferPoolAccessor2.0(30655): bufferpool2 0xb400007220b32a28 : 0(0 size) total buffers - 0(0 size) used 
+buffers - 0/5 (recycle/alloc) - 4/14 (fetch/transfer)D/BufferPoolAccessor2.0(30655): evictor expired: 1, evicted: 1
+D/AudioTrack(30655): setVolume(2932) left 0.500 right 0.500 , callingPid 30655
+D/AudioTrack(30655): start(2932): prior state:STATE_STOPPED output 13 stream 3 session 19161
+D/AudioTrackExtImpl(30655): setAudioBoostTid
+D/AudioTrackExtImpl(30655): oplusDumpValue PID is 30655  Tid is 30655
+I/AudioTrack(30655): set(): type=audio,case=1,attributes=1,content_type=2,usage=1,source=0,flags=0x800    
+D/AudioTrackExtImpl(30655): AudioTrackExtImpl init
+D/AudioTrack(30655): set(): streamType 3, sampleRate 
+48000, format 0x1, channelMask 0x3, frameCount 0, flags #4, notificationFrames 0, sessionId 0, transferType 0, uid -1, pid -1
+I/AudioTrack(30655): set(): 0xb4000072224b0600, Create AudioTrackThread, tid = 514
+V/ListServiceUtils(30655): checkInListByUid module:audio-choppy-boost uid:10451 cost 386us return 0       
+D/AudioTrackExtImpl(30655): setAudioBoostTid
+D/AudioTrackExtImpl(30655): oplusDumpValue PID is 30655  Tid is 30655
+I/AudioTrack(30655): createTrack_l(0): AUDIO_OUTPUT_FLAG_FAST successful; frameCount 0 -> 8064
+I/AudioTrack(30655): createTrack_l(2933) on outputId(13) : 0xb4000072224b0600, mCblk = 0x73b527b100,  mLatency = 210, mAfLatency = 42, frameCount = 8064, mSampleRate = 48000, mFlags = 0x4, mReqFrameCount = 8064, 
+mNotificationFramesAct = 0
+D/AudioTrack(30655): setVolume(2933) left 0.500 right 0.500 , callingPid 30655
+D/AudioTrack(30655): start(2933): prior state:STATE_STOPPED output 13 stream 3 session 19169
+D/AudioTrackExtImpl(30655): setAudioBoostTid
+D/AudioTrackExtImpl(30655): setAudioBoostTid This tid has been boosted
+D/AudioManager(30655): dispatching onAudioFocusChange(-1) to android.media.AudioManager@10bd78exyz.luan.audioplayers.player.ModernFocusManager$$ExternalSyntheticLambda0@38c3baf
+D/AudioTrack(30655): pause(2932): prior state:STATE_ACTIVE output 13 stream 3 session 19161
+D/AudioTrackExtImpl(30655): clearAudioBoostTid       
+D/AudioTrackExtImpl(30655): clearAudioBoostTid  pid 30655  tid 30655
+D/AudioTrack(30655): stop(2933): prior state:STATE_ACTIVE output 13 stream 3 session 19169
+D/AudioTrackExtImpl(30655): clearAudioBoostTid       
+D/AudioTrackExtImpl(30655): clearAudioBoostTid  pid 30655  tid 30655
+I/AudioTrack(30655): stop(2933): 0xb4000072224b0600 stop done
+D/AudioTrack(30655): setVolume(2933) left 0.500 right 0.500 , callingPid 30655
+D/AudioTrack(30655): start(2933): prior state:STATE_STOPPED output 13 stream 3 session 19169
+D/AudioTrackExtImpl(30655): setAudioBoostTid
+D/AudioTrackExtImpl(30655): oplusDumpValue PID is 30655  Tid is 30655
+D/AudioManager(30655): dispatching onAudioFocusChange(-1) to android.media.AudioManager@10bd78exyz.luan.audioplayers.player.ModernFocusManager$$ExternalSyntheticLambda0@705d745
+D/OplusSystemUINavigationGesture(30655): [GESTURE_BUTTON] swipe from 0
+D/OplusSystemUINavigationGesture(30655): [GESTURE_BUTTON] Hit Gesture Region !
+I/Quality (30655): Skipped: false 1 cost 19.461409 refreshRate 16666667 bit true processName com.niteihobe.bangla_ai_calculator
+D/AudioTrack(30655): stop(2933): prior state:STATE_ACTIVE output 13 stream 3 session 19169
+D/AudioTrackExtImpl(30655): clearAudioBoostTid       
+I/Quality (30655): Skipped: false 1 cost 31.89007 refreshRate 16396512 bit true processName com.niteihobe.bangla_ai_calculator
+D/AudioTrackExtImpl(30655): clearAudioBoostTid  pid 30655  tid 30655
+I/AudioTrack(30655): stop(2933): 0xb4000072224b0600 stop done
+I/Quality (30655): Skipped: false 1 cost 30.07684 refreshRate 16475018 bit true processName com.niteihobe.bangla_ai_calculator
+D/AudioTrack(30655): setVolume(2933) left 0.500 right 0.500 , callingPid 30655
+D/AudioTrack(30655): start(2933): prior state:STATE_STOPPED output 13 stream 3 session 19169
+D/AudioTrackExtImpl(30655): setAudioBoostTid
+D/AudioTrackExtImpl(30655): oplusDumpValue PID is 30655  Tid is 30655
+D/AudioManager(30655): dispatching onAudioFocusChange(-1) to android.media.AudioManager@10bd78exyz.luan.audioplayers.player.ModernFocusManager$$ExternalSyntheticLambda0@c6ae3cb
+I/AudioTrack(30655): set(): type=audio,case=1,attributes=1,content_type=2,usage=1,source=0,flags=0x800    
+D/AudioTrackExtImpl(30655): AudioTrackExtImpl init
+D/AudioTrack(30655): set(): streamType 3, sampleRate 
+48000, format 0x1, channelMask 0x3, frameCount 0, flags #4, notificationFrames 0, sessionId 0, transferType 0, uid -1, pid -1
+I/AudioTrack(30655): set(): 0xb4000072224f2000, Create AudioTrackThread, tid = 551
+V/ListServiceUtils(30655): checkInListByUid module:audio-choppy-boost uid:10451 cost 1232us return 0      
+E/ListServiceUtils(30655): checkInListByUid module:audio-choppy-boost uid:10451 cost 1232us return 0      
+D/AudioTrackExtImpl(30655): setAudioBoostTid
+D/AudioTrackExtImpl(30655): oplusDumpValue PID is 30655  Tid is 30655
+D/AudioTrack(30655): stop(2933): prior state:STATE_ACTIVE output 13 stream 3 session 19169
+D/AudioTrackExtImpl(30655): clearAudioBoostTid       
+D/AudioTrackExtImpl(30655): clearAudioBoostTid  pid 30655  tid 30655
+I/AudioTrack(30655): stop(2933): 0xb4000072224b0600 stop done
+I/AudioTrack(30655): createTrack_l(0): AUDIO_OUTPUT_FLAG_FAST successful; frameCount 0 -> 8064
+I/AudioTrack(30655): createTrack_l(2934) on outputId(13) : 0xb4000072224f2000, mCblk = 0x73b527a200,  mLatency = 210, mAfLatency = 42, frameCount = 8064, mSampleRate = 48000, mFlags = 0x4, mReqFrameCount = 8064, 
+mNotificationFramesAct = 0
+D/AudioTrack(30655): setVolume(2934) left 0.500 right 0.500 , callingPid 30655
+D/AudioTrack(30655): start(2934): prior state:STATE_STOPPED output 13 stream 3 session 19177
+D/AudioTrackExtImpl(30655): setAudioBoostTid
+D/AudioTrackExtImpl(30655): setAudioBoostTid This tid has been boosted
+D/AudioManager(30655): dispatching onAudioFocusChange(-1) to android.media.AudioManager@10bd78exyz.luan.audioplayers.player.ModernFocusManager$$ExternalSyntheticLambda0@531a2c1
+D/AudioTrack(30655): stop(2934): prior state:STATE_ACTIVE output 13 stream 3 session 19177
+D/AudioTrackExtImpl(30655): clearAudioBoostTid
+D/AudioTrackExtImpl(30655): clearAudioBoostTid  pid 30655  tid 30655
+I/AudioTrack(30655): stop(2934): 0xb4000072224f2000 stop done
+E/SQLiteLog(30655): (1) table calculation_history has no column named needs_sync in "INSERT INTO calculation_history (expression, result, timestamp, name, note, is_bookmarked, reminder_time, reminder_triggered, is_alarm_enabled, alar
+I/flutter (30655): ❌ Error inserting to database: Dat
+abaseException(table calculation_history has no column named needs_sync (code 1 SQLITE_ERROR): , while compiling: INSERT INTO calculation_history (expression, 
+result, timestamp, name, note, is_bookmarked, reminder_time, reminder_triggered, is_alarm_enabled, alarm_time, alarm_sound_path, needs_sync, is_backed_up, created_at, updated_at) VALUES (?, ?, ?, NULL, NULL, ?, NULL, ?, ?, NULL, NULL, ?, ?, ?, ?)) sql 'INSERT INTO 
+calculation_history (expression, result, timestamp, name, note, is_bookmarked, reminder_time, reminder_triggered, is_alarm_enabled, alarm_time, alarm_sound_path, needs_sync, is_backed_up, created_at, updated_at) 
+VALUES (?, ?, ?, NULL, NULL, ?, NULL, ?, ?, NULL, NULL, ?, ?, ?, ?)' args [৭৫৯+৩৬, ৭৯৫, 1761663881139, 0, 
+0, 0, 0, 0, 1761663881140, 1761663881140]
+D/AudioTrack(30655): setVolume(2934) left 0.500 right 0.500 , callingPid 30655
+D/AudioTrack(30655): start(2934): prior state:STATE_STOPPED output 13 stream 3 session 19177
+D/AudioTrackExtImpl(30655): setAudioBoostTid
+D/AudioTrackExtImpl(30655): oplusDumpValue PID is 30655  Tid is 30655
+D/AudioManager(30655): dispatching onAudioFocusChange(-1) to android.media.AudioManager@10bd78exyz.luan.audioplayers.player.ModernFocusManager$$ExternalSyntheticLambda0@141f1a7
+D/AudioTrack(30655): stop(2934): prior state:STATE_ACTIVE output 13 stream 3 session 19177
+D/AudioTrackExtImpl(30655): clearAudioBoostTid
+D/AudioTrackExtImpl(30655): clearAudioBoostTid  pid 30655  tid 30655
+I/AudioTrack(30655): stop(2934): 0xb4000072224f2000 stop done
+E/SQLiteLog(30655): (1) table calculation_history has no column named needs_sync in "INSERT INTO calculation_history (expression, result, timestamp, name, note, is_bookmarked, reminder_time, reminder_triggered, is_alarm_enabled, alar
+I/flutter (30655): ❌ Error inserting to database: Dat
+abaseException(table calculation_history has no column named needs_sync (code 1 SQLITE_ERROR): , while compiling: INSERT INTO calculation_history (expression, 
+result, timestamp, name, note, is_bookmarked, reminder_time, reminder_triggered, is_alarm_enabled, alarm_time, alarm_sound_path, needs_sync, is_backed_up, created_at, updated_at) VALUES (?, ?, ?, NULL, NULL, ?, NULL, ?, ?, NULL, NULL, ?, ?, ?, ?)) sql 'INSERT INTO 
+calculation_history (expression, result, timestamp, name, note, is_bookmarked, reminder_time, reminder_triggered, is_alarm_enabled, alarm_time, alarm_sound_path, needs_sync, is_backed_up, created_at, updated_at) 
+VALUES (?, ?, ?, NULL, NULL, ?, NULL, ?, ?, NULL, NULL, ?, ?, ?, ?)' args [৭৫৯+৩৬, ৭৯৫, 1761663881785, 0, 
+0, 0, 0, 0, 1761663881785, 1761663881785]
+D/AudioTrack(30655): setVolume(2934) left 0.500 right 0.500 , callingPid 30655
+D/AudioTrack(30655): start(2934): prior state:STATE_STOPPED output 13 stream 3 session 19177
+D/AudioTrackExtImpl(30655): setAudioBoostTid
+D/AudioTrackExtImpl(30655): oplusDumpValue PID is 30655  Tid is 30655
+D/AudioManager(30655): dispatching onAudioFocusChange(-1) to android.media.AudioManager@10bd78exyz.luan.audioplayers.player.ModernFocusManager$$ExternalSyntheticLambda0@6a5a6f2
+D/AudioTrack(30655): stop(2934): prior state:STATE_ACTIVE output 13 stream 3 session 19177
+D/AudioTrackExtImpl(30655): clearAudioBoostTid       
+D/AudioTrackExtImpl(30655): clearAudioBoostTid  pid 30655  tid 30655
+I/AudioTrack(30655): stop(2934): 0xb4000072224f2000 stop done
+I/ScrollIdentify(30655): on fling
+D/AudioTrack(30655): setVolume(2934) left 0.500 right 0.500 , callingPid 30655
+D/AudioTrack(30655): start(2934): prior state:STATE_STOPPED output 13 stream 3 session 19177
+I/libPerfCtl(30655): fbcNotifySbeRescue ret=-1
+I/libPerfCtl(30655): fbcNotifySbeRescue ret=-1       
+D/AudioTrackExtImpl(30655): setAudioBoostTid
+D/AudioTrackExtImpl(30655): oplusDumpValue PID is 30655  Tid is 30655
+D/AudioManager(30655): dispatching onAudioFocusChange(-1) to android.media.AudioManager@10bd78exyz.luan.audioplayers.player.ModernFocusManager$$ExternalSyntheticLambda0@4e6e8f9
+I/libPerfCtl(30655): fbcNotifySbeRescue ret=-1       
+I/Quality (30655): Skipped: false 1 cost 19.318205 refreshRate 16400903 bit true processName com.niteihobe.bangla_ai_calculator
+I/libPerfCtl(30655): fbcNotifySbeRescue ret=-1       
+D/AudioTrack(30655): setVolume(2933) left 0.500 right 0.500 , callingPid 30655
+D/AudioTrack(30655): start(2933): prior state:STATE_STOPPED output 13 stream 3 session 19169
+D/AudioTrackExtImpl(30655): setAudioBoostTid
+D/AudioTrackExtImpl(30655): oplusDumpValue PID is 30655  Tid is 30655
+D/AudioManager(30655): dispatching onAudioFocusChange(-1) to android.media.AudioManager@10bd78exyz.luan.audioplayers.player.ModernFocusManager$$ExternalSyntheticLambda0@e496e9f
+D/AudioTrack(30655): pause(2934): prior state:STATE_ACTIVE output 13 stream 3 session 19177
+D/AudioTrackExtImpl(30655): clearAudioBoostTid
+D/AudioTrackExtImpl(30655): clearAudioBoostTid  pid 30655  tid 30655
+D/AudioTrack(30655): stop(2934): prior state:STATE_PAUSED output 13 stream 3 session 19177
+D/AudioTrackExtImpl(30655): clearAudioBoostTid       
+I/AudioTrack(30655): stop(2934): 0xb4000072224f2000 stop done
+D/AudioTrack(30655): stop(2933): prior state:STATE_ACTIVE output 13 stream 3 session 19169
+D/AudioTrackExtImpl(30655): clearAudioBoostTid       
+D/AudioTrackExtImpl(30655): clearAudioBoostTid  pid 30655  tid 30655
+I/AudioTrack(30655): stop(2933): 0xb4000072224b0600 stop done
+I/libPerfCtl(30655): fbcNotifySbeRescue ret=-1
+I/Quality (30655): Skipped: false 1 cost 18.778715 refreshRate 16407561 bit true processName com.niteihobe.bangla_ai_calculator
+I/libPerfCtl(30655): fbcNotifySbeRescue ret=-1       
+I/Quality (30655): Skipped: false 2 cost 40.436024 refreshRate 16395569 bit true processName com.niteihobe.bangla_ai_calculator
+D/OplusSystemUINavigationGesture(30655): [GESTURE_SIDE_BAR] swipe from 1
+D/OplusSystemUINavigationGesture(30655): [GESTURE_SIDE_BAR] Hit Side Bar Region !
+W/System  (30655): Ignoring header X-Firebase-Locale 
+because its value was null.
+W/System  (30655): Ignoring header X-Firebase-Locale 
+because its value was null.
+D/FirebaseAuth(30655): Notifying id token listeners about user ( u0DETTtmjwdbwLaPe0eymihlDz52 ).
+I/a_ai_calculator(30655): Background concurrent copying GC freed 3875KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 3893KB/7786KB, paused 224us,173us total 
+121.379ms
+D/OplusSystemUINavigationGesture(30655): [GESTURE_BUTTON] swipe from 0
+D/OplusSystemUINavigationGesture(30655): [GESTURE_BUTTON] Hit Gesture Region !
+I/Quality (30655): Skipped: false 1 cost 18.179224 refreshRate 16412328 bit true processName com.niteihobe.bangla_ai_calculator
+I/a_ai_calculator(30655): Background concurrent copying GC freed 3863KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 3907KB/7815KB, paused 237us,132us total 
+134.242ms
+I/a_ai_calculator(30655): Background concurrent copying GC freed 3833KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 3893KB/7787KB, paused 280us,152us total 
+125.426ms
+I/a_ai_calculator(30655): Background concurrent copying GC freed 3892KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 3859KB/7718KB, paused 342us,144us total 
+138.059ms
+I/a_ai_calculator(30655): Background concurrent copying GC freed 3863KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 3893KB/7787KB, paused 277us,585us total 
+127.519ms
+I/a_ai_calculator(30655): Background concurrent copying GC freed 3923KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 3910KB/7820KB, paused 402us,167us total 
+137.193ms
+I/a_ai_calculator(30655): Background young concurrent copying GC freed 3672KB AllocSpace bytes, 0(0B) LOS 
+objects, 46% free, 4008KB/7521KB, paused 2.549ms,360us total 314.985ms
+I/a_ai_calculator(30655): Background young concurrent copying GC freed 3653KB AllocSpace bytes, 0(0B) LOS 
+objects, 49% free, 3821KB/7521KB, paused 6.358ms,293us total 98.778ms

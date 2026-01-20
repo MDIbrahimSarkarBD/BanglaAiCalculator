@@ -1,0 +1,59 @@
+[33mdb7420c[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmy-fix-branch[m[33m)[m HEAD@{0}: reset: moving to db7420c125958f210f848e3421c73e825b475eb8
+[33m394b54f[m HEAD@{1}: checkout: moving from 5412c239ae8a2e08d6f6d934bea1e53ef979cbde to my-fix-branch
+[33m5412c23[m HEAD@{2}: commit (amend): sound optimization system of calculator screen
+[33mddbb6be[m HEAD@{3}: commit: sound optimization system of calculator screen
+[33m1c84ac5[m HEAD@{4}: commit: calculator - display improving 1
+[33ma3ec282[m HEAD@{5}: commit: drive problem not soslveing 2
+[33m29b2b31[m HEAD@{6}: commit: test commit google drive sync 2
+[33me802fa9[m HEAD@{7}: checkout: moving from my-fix-branch to e802fa9f4c998f6441460ed326936cc75af90f98
+[33m394b54f[m HEAD@{8}: commit: Save changes after v-1.0.0
+[33mdb7420c[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmy-fix-branch[m[33m)[m HEAD@{9}: commit: test commit google drive sync 1
+[33me802fa9[m HEAD@{10}: checkout: moving from e7a134be733cf019951f6d00cb023a83603183bc to my-fix-branch
+[33me7a134b[m[33m ([m[1;33mtag: [m[1;33m20-10-2025[m[33m)[m HEAD@{11}: checkout: moving from 35714eae2c48c16c22e475c63e5e5b6e5057ad29 to refs/tags/20-10-2025
+[33m35714ea[m[33m ([m[1;33mtag: [m[1;33mtest-1tag[m[33m)[m HEAD@{12}: checkout: moving from my-fix-branch to refs/tags/test-1tag
+[33me802fa9[m HEAD@{13}: checkout: moving from master to my-fix-branch
+[33me42adb4[m[33m ([m[1;32mmaster[m[33m)[m HEAD@{14}: checkout: moving from my-fix-branch to master
+[33me802fa9[m HEAD@{15}: commit: Save changes after v-1.0.0
+[33me7a134b[m[33m ([m[1;33mtag: [m[1;33m20-10-2025[m[33m)[m HEAD@{16}: checkout: moving from e7a134be733cf019951f6d00cb023a83603183bc to my-fix-branch
+[33me7a134b[m[33m ([m[1;33mtag: [m[1;33m20-10-2025[m[33m)[m HEAD@{17}: revert: Reapply "version: 1.0 completedapp optimise scanner number language change login implement drive send"
+[33m360405d[m HEAD@{18}: revert: Revert "version: 1.0 completedapp optimise scanner number language change login implement drive send"
+[33m47146cf[m[33m ([m[1;33mtag: [m[1;33mkeywork[m[33m)[m HEAD@{19}: commit: version: 1.0 completedapp optimise scanner number language change login implement drive send
+[33mdeb5b4d[m HEAD@{20}: commit: ৭.৩ google
+[33m3b1d965[m HEAD@{21}: commit: my code edit 1
+[33m960ba65[m[33m ([m[1;33mtag: [m[1;33msignup-work[m[33m)[m HEAD@{22}: commit: singup working
+[33m573be6c[m[33m ([m[1;33mtag: [m[1;33mv-1.0.0[m[33m)[m HEAD@{23}: checkout: moving from 0994014775fb2a78ee8379d6d77f6eb3f852b9b7 to v-1.0.0
+[33m0994014[m[33m ([m[1;33mtag: [m[1;33mv1.0.0[m[33m)[m HEAD@{24}: checkout: moving from master to v1.0.0
+[33me42adb4[m[33m ([m[1;32mmaster[m[33m)[m HEAD@{25}: commit: v:1.0.2
+[33m7f78d20[m HEAD@{26}: commit: refactor: clean up unused imports and dead code
+[33me74c180[m HEAD@{27}: commit: v:1.0.1
+[33m35714ea[m[33m ([m[1;33mtag: [m[1;33mtest-1tag[m[33m)[m HEAD@{28}: commit: ai koreche - উন্নত ক্যালকুলেটর
+[33m4a75300[m HEAD@{29}: commit: refactor: remove unused imports and simplify drive service auth flow
+[33me6f3a84[m HEAD@{30}: commit: hitory manager impliment
+[33md0fb3e2[m HEAD@{31}: commit: history tab remove
+[33m8fbec00[m HEAD@{32}: commit: not solving 1
+[33m0e8efe4[m HEAD@{33}: commit: feat(notification): add reminder notification highlighting in history screen
+[33m15cb872[m HEAD@{34}: commit: feat(ai): add Gemini AI integration and API settings
+[33m7fc88a5[m HEAD@{35}: commit: - Google Play Store policy 1
+[33m0303056[m HEAD@{36}: reset: moving to 0303056873e00973b5374e02e7dbb5b98e66c626
+[33mb89e11c[m HEAD@{37}: commit: not error solve sscreen white
+[33m6c86967[m HEAD@{38}: commit: commite all from ai
+[33m7c6ab03[m HEAD@{39}: commit: feat(history): implement enhanced history system with filtering, backup and UI improvements
+[33m0303056[m HEAD@{40}: commit: work reminder backend
+[33me766dcc[m HEAD@{41}: commit: feat(reminders): add end time support for reminders and enhance background service
+[33m071d488[m HEAD@{42}: commit: feat(auth): implement unified auth service with mock fallback
+[33m573be6c[m[33m ([m[1;33mtag: [m[1;33mv-1.0.0[m[33m)[m HEAD@{43}: commit: relese versin 1.0.0
+[33m14d95cf[m HEAD@{44}: commit: feat(auth): implement Firebase authentication and navigation improvements
+[33m8cb88bb[m HEAD@{45}: commit: feat: add Firebase integration and update app icons
+[33m155c954[m HEAD@{46}: reset: moving to 155c954f3af04ccaef32eae148430341b35c1ffa
+[33m6f6278d[m HEAD@{47}: commit: feat(todo): add reminder functionality to todo items
+[33m155c954[m HEAD@{48}: commit: feat(storage): implement robust storage system with SQLite and backup support
+[33mb437d73[m HEAD@{49}: commit: test(alarm): improve test coverage for alarm and notification services
+[33m0994014[m[33m ([m[1;33mtag: [m[1;33mv1.0.0[m[33m)[m HEAD@{50}: commit: chore: bump version to 1.0.0 - stable release with Bengali AI calculator features
+[33m5a70f58[m HEAD@{51}: commit: reminfr fix
+[33m4099244[m HEAD@{52}: commit: WORK NOTIFICATION 2
+[33mf13c80f[m HEAD@{53}: commit: notificatin frist time manula permition
+[33mf6a8658[m HEAD@{54}: commit: some notificatin 1
+[33m4ec42b9[m HEAD@{55}: commit: feat(ai): add AI integration with streaming text demo and API service
+[33mb656753[m HEAD@{56}: commit: history alarm modify and some future add
+[33md7fd15d[m HEAD@{57}: reset: moving to d7fd15d009a68825bc190ba0200ec16317ee1289
+[33md7fd15d[m HEAD@{58}: commit (initial): version: 1.0 completed

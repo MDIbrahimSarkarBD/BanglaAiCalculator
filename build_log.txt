@@ -1,0 +1,3 @@
+Building Windows application...                                 
+Nuget.exe not found, trying to download or use cached version.
+Terminate batch job (Y/N)? 
